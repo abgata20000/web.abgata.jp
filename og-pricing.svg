@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#fcf9f0"/>
+  <defs><clipPath id="frame"><rect x="545" y="85" width="600" height="400" rx="22"/></clipPath></defs><g clip-path="url(#frame)"><svg x="545" y="85" width="600" height="400" viewBox="240 298 759 506" overflow="hidden"><image width="1440" height="810" xlink:href="images/renewal/hero-1440.webp"/></svg></g>
+  <g transform="translate(60 55) scale(1.15)"><path fill-rule="evenodd" fill="#e61e1e" d="M0 0h36v43H26V26H10v17H0zm10 10h16v8H10zM54 0h36v43H54zm10 10h16v8H64zm0 16h16v8H64z"/></g>
+  <g fill="#282724" font-family="Hiragino Sans, Noto Sans CJK JP, sans-serif" font-weight="700">
+    <text x="182" y="91" font-size="30">エイビー</text>
+    <text x="60" y="193" fill="#b81818" font-size="21" letter-spacing="3">PRICING &amp; PARTNERSHIP</text>
+    <text x="55" y="282" font-size="64" letter-spacing="-2" fill="#b81818">費用・協業</text>
+    <text x="55" y="372" font-size="64" letter-spacing="-2" fill="#282724">やりたいことに、</text>
+    <text x="55" y="462" font-size="64" letter-spacing="-2" fill="#282724">合う始め方を。</text>
+    <path d="M60 514 H1140" stroke="#cfc6b6" stroke-width="2"/>
+    <text x="60" y="574" font-size="26">月額3プランと、一緒に事業を立ち上げる協業の形。</text>
+    <text x="1140" y="574" text-anchor="end" font-size="25" letter-spacing="1.5">abgata.jp</text>
+  </g>
+</svg>
